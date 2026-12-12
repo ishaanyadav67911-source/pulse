@@ -1,0 +1,6 @@
+{
+  "name": "PULSE",
+  "description": "Next-generation real-time messaging platform built on Firebase Spark with Zero-Trust security rules.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
